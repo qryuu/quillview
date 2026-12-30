@@ -37,6 +37,7 @@ mac:
   artifactName: ${productName}-${version}-mac-${arch}.${ext}
 linux:
   category: Development
+  maintainer: QuillView Contributors <qryuu@users.noreply.github.com>
   target:
     - target: AppImage
       arch:
