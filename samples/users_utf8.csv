@@ -1,0 +1,31 @@
+id,name,department,role,email,location,bio
+U001,田中 太郎,開発基盤チーム,"Lead Engineer, Platform",taro.tanaka@example.com,"Tokyo, Japan","TypeScript と Electron の基盤設計を担当。
+複数行メモのパース検証用データ。"
+U002,佐藤 花子,プロダクトデザイン,UI/UX Designer,hanako.sato@example.com,"Osaka, Japan",デザインシステムとアクセシビリティ改善を推進
+U003,鈴木 一郎,データエンジニアリング,"Senior Engineer, Data",ichiro.suzuki@example.com,"Nagoya, Japan","10,000行以上のCSV高速処理を担当。
+文字コード変換（UTF-8 / Shift_JIS）も検証。"
+U004,高橋 美咲,品質保証,"QA Lead, Automation",misaki.takahashi@example.com,"Fukuoka, Japan",Playwright E2E と Vitest 統合テストを整備
+U005,Alex Rivera,Developer Experience,Staff Developer Advocate,alex.rivera@example.com,"Seattle, USA","Writes OSS documentation, tutorials, and sample workspaces."
+U006,伊藤 健太,セキュリティ,Security Architect,kenta.ito@example.com,"Tokyo, Japan",サンドボックスとローカルMCP通信の監査を担当
+U007,渡辺 真由,AI連携推進,AI Systems Engineer,mayu.watanabe@example.com,"Sapporo, Japan",MCP サーバーと構造化レビュープロンプトを設計
+U008,山本 大輔,インフラ基盤,Release Engineer,daisuke.yamamoto@example.com,"Tokyo, Japan","Windows / macOS / Linux のマルチOSビルドを自動化"
+U009,中村 さくら,プロダクト企画,Product Manager,sakura.nakamura@example.com,"Kyoto, Japan",ユーザーインタビューとロードマップ策定を担当
+U010,Elena Rostova,Core Engineering,Principal Engineer,elena.rostova@example.com,"Berlin, Germany","Focused on clean-room parsers, virtual scrolling, and zero-dependency core modules."
+U011,小林 誠,開発基盤チーム,Frontend Engineer,makoto.kobayashi@example.com,"Yokohama, Japan",React 19 コンポーネントとキーボード操作性を担当
+U012,加藤 優子,カスタマーサクセス,"Customer Engineer, Enterprise",yuko.kato@example.com,"Tokyo, Japan",業務帳票 CSV の現場導入支援を実施
+U013,吉田 拓海,品質保証,Test Engineer,takumi.yoshida@example.com,"Sendai, Japan",Diff ハイライトとファイル監視の回帰テストを担当
+U014,Marcus Chen,Developer Relations,Technical Writer,marcus.chen@example.com,"Toronto, Canada","Maintains CONTRIBUTING.md, SECURITY.md, and architecture guides."
+U015,松本 彩香,データエンジニアリング,Data Analyst,ayaka.matsumoto@example.com,"Kobe, Japan",売上集計 CSV とフィルタリング仕様の検証を担当
+U016,井上 翔太,開発基盤チーム,Desktop Runtime Engineer,shota.inoue@example.com,"Tokyo, Japan",Electron IPC とプリロードスクリプトの型安全性を担保
+U017,木村 凛,AI連携推進,Prompt Engineer,rin.kimura@example.com,"Hiroshima, Japan",単発 AI アクションとレビュー出力フォーマットを改善
+U018,林 亮介,セキュリティ,AppSec Engineer,ryosuke.hayashi@example.com,"Tokyo, Japan",DOMPurify と CSP ポリシーの厳格化を実施
+U019,Priya Nair,Core Engineering,Performance Engineer,priya.nair@example.com,"London, UK","Benchmarks 10k-row CSV rendering and incremental line diffing."
+U020,清水 智子,プロダクトデザイン,Visual Designer,tomoko.shimizu@example.com,"Nagano, Japan",ダークモード・ライトモードのカラートークンを設計
+U021,森 健二,インフラ基盤,CI/CD Specialist,kenji.mori@example.com,"Tokyo, Japan",GitHub Actions でのマルチOSテスト自動化を維持
+U022,阿部 奈々,開発基盤チーム,Fullstack Engineer,nana.abe@example.com,"Chiba, Japan",検索ハイライトとセル直接編集のUXを改善
+U023,池田 悠斗,データエンジニアリング,Backend Engineer,yuto.ikeda@example.com,"Osaka, Japan",Shift_JIS 双方向エンコーディング検証ツールを作成
+U024,Sofia Rossi,Quality Assurance,QA Automation Engineer,sofia.rossi@example.com,"Milan, Italy","Verifies cross-platform file watching and conflict recovery flows."
+U025,橋本 涼,開発基盤チーム,Software Engineer,ryo.hashimoto@example.com,"Tokyo, Japan","Markdown プレビューと KaTeX / Mermaid 統合を担当"
+U026,石川 葵,プロダクト企画,Technical PM,aoi.ishikawa@example.com,"Kanazawa, Japan",OSS 公開に向けたショーケースサンプルを企画
+U027,前田 剛,セキュリティ,Privacy Engineer,tsuyoshi.maeda@example.com,"Tokyo, Japan",機密情報混入防止チェックリストを運用
+U028,Hannah Kim,Developer Experience,OSS Maintainer,hannah.kim@example.com,"Seoul, South Korea","Coordinates community pull requests and release notes."

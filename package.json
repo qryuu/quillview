@@ -1,0 +1,62 @@
+{
+  "name": "quillview",
+  "version": "0.1.0",
+  "description": "Cross-platform companion viewer & lightweight editor for Code, Markdown, and CSV with an embedded MCP bridge for Antigravity.",
+  "main": "dist/electron/main/main.js",
+  "bin": {
+    "quillview-mcp": "dist/electron/mcp-stdio.js"
+  },
+  "scripts": {
+    "dev:renderer": "vite",
+    "build:main": "tsc -p tsconfig.node.json",
+    "build:renderer": "vite build",
+    "build": "npm run build:main && npm run build:renderer",
+    "typecheck": "tsc --noEmit && tsc -p tsconfig.node.json --noEmit",
+    "start": "npm run build && electron .",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "test:e2e": "playwright test tests/e2e",
+    "test": "npm run test:unit && npm run test:integration && npm run test:e2e",
+    "pack:dir": "npm run build && electron-builder --dir",
+    "dist": "npm run build && electron-builder --publish never",
+    "dist:win": "npm run build && electron-builder --win --publish never",
+    "dist:mac": "npm run build && electron-builder --mac --publish never",
+    "dist:linux": "npm run build && electron-builder --linux --publish never"
+  },
+  "keywords": [
+    "electron",
+    "mcp",
+    "antigravity",
+    "markdown",
+    "csv",
+    "viewer",
+    "editor",
+    "shift-jis",
+    "mermaid",
+    "katex"
+  ],
+  "author": "QuillView Contributors",
+  "license": "MIT",
+  "dependencies": {
+    "dompurify": "^3.5.2",
+    "katex": "^0.16.38",
+    "lucide-react": "^1.96.0",
+    "marked": "^18.4.5",
+    "mermaid": "^13.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/dompurify": "^3.2.0",
+    "@types/katex": "^0.16.8",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
