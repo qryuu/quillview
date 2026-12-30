@@ -69,7 +69,7 @@ For full technical specifications, state diagrams, and OSS design rationale, see
 
 ### Prerequisites
 
-- **Node.js** `20+` (verified on Node.js `24.x`)
+- **Node.js** `22+` (recommended `24.x` LTS; Node.js 20 is EoL)
 - **npm** `10+`
 
 No Rust, Go, or Python toolchain is required.
@@ -176,9 +176,9 @@ QuillView uses `electron-builder` (`electron-builder.yml`) for cross-platform pa
 npm run pack:dir
 
 # Build distributable packages for the current OS
-npm run dist:win    # Windows: *-win-x64-setup.exe & *-win-x64-portable.exe
-npm run dist:mac    # macOS:   *-mac-arm64.dmg & *-mac-arm64.zip
-npm run dist:linux  # Linux:   *-linux-x64.AppImage & *-linux-x64.deb
+npm run dist:win    # Windows (x64 / arm64): *-setup.exe & *-portable.exe
+npm run dist:mac    # macOS (arm64):         *-mac-arm64.dmg & *-mac-arm64.zip
+npm run dist:linux  # Linux (x64 / aarch64): *.AppImage, *.deb & *.rpm
 ```
 
 ### Automated Release Pipeline (GitHub Actions)

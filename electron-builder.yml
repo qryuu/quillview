@@ -16,9 +16,11 @@ win:
     - target: nsis
       arch:
         - x64
+        - arm64
     - target: portable
       arch:
         - x64
+        - arm64
 nsis:
   oneClick: false
   allowToChangeInstallationDirectory: true
@@ -42,7 +44,13 @@ linux:
     - target: AppImage
       arch:
         - x64
+        - arm64
     - target: deb
       arch:
         - x64
+        - arm64
+    - target: rpm
+      arch:
+        - x64
+        - arm64
   artifactName: ${productName}-${version}-linux-${arch}.${ext}
