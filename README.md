@@ -39,7 +39,7 @@ Pre-built binaries are available on the [GitHub Releases](https://github.com/qry
 - **GFM, Math & Diagrams built in**: Renders GitHub Flavored Markdown tables, task lists, strikethrough, local **KaTeX** math (`$...$` / `$$...$$`, zero CDN), **Mermaid** diagrams (`securityLevel: 'strict'`), and workspace-relative images safely via `quillview-asset://`.
 - **Paragraph-level review**: Click any paragraph to select it and attach targeted instructions for your AI agent.
 
-![Markdown Split Editor & Light Theme](./docs/screenshots/markdown-split-light.png)
+![Markdown Split Editor & Light Theme](./docs/screenshots/markdown-split-light-en.png)
 
 ### 2. High-Speed 10,000-Row CSV Grid & Safe Encoding Handling
 - **Built for real-world data**: Smooth virtual scrolling for `10,000+` rows with numeric-aware sorting, global & per-column filters, and `Prev`/`Next` cell search that auto-scrolls directly to matches.
