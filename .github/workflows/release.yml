@@ -20,10 +20,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '24'
           cache: 'npm'
@@ -75,13 +75,19 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: '24'
           cache: 'npm'
+
+      - name: Install RPM packaging tools (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y rpm
 
       - name: Install dependencies
         run: npm ci
@@ -93,7 +99,7 @@ jobs:
         run: npm run ${{ matrix.script }}
 
       - name: Upload built packages
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.artifact_name }}
           path: |
@@ -102,6 +108,7 @@ jobs:
             release/*.zip
             release/*.AppImage
             release/*.deb
+            release/*.rpm
           if-no-files-found: error
           retention-days: 14
 
@@ -112,10 +119,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Download all OS release artifacts
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           path: release-assets
           merge-multiple: true
@@ -136,11 +143,11 @@ jobs:
           cat <<'EOF' > release-notes.md
           ## Downloads
 
-          Choose the installer or archive for your operating system below, and verify integrity with `SHA256SUMS.txt`.
+          Choose the installer or archive for your operating system and architecture below, and verify integrity with `SHA256SUMS.txt`.
 
-          - **Windows (x64)**: `*-win-x64-setup.exe` (NSIS installer) or `*-win-x64-portable.exe` (Portable)
-          - **macOS (Apple Silicon / arm64)**: `*-mac-arm64.dmg` or `*-mac-arm64.zip`
-          - **Linux (x64)**: `*-linux-x64.AppImage` or `*-linux-x64.deb`
+          - **Windows (`x64` / `arm64`)**: `*-win-*-setup.exe` (NSIS installer) or `*-win-*-portable.exe` (Portable)
+          - **macOS (Apple Silicon / `arm64`)**: `*-mac-arm64.dmg` or `*-mac-arm64.zip`
+          - **Linux (`x86_64` / `aarch64` / `arm64`)**: `*.AppImage`, `*.deb` (Debian/Ubuntu), or `*.rpm` (Fedora/RHEL/Rocky/AlmaLinux)
 
           > **Note on Unsigned OSS Builds**:
           > - **Windows**: If SmartScreen appears, click **More info → Run anyway**.

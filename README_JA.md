@@ -69,7 +69,7 @@ src/renderer/     React 19 + Vite UI（3ペイン構成、仮想 CSV グリッ�
 
 ### 前提環境
 
-- **Node.js** `20+`（Node.js `24.x` で検証済み）
+- **Node.js** `22+`（推奨 `24.x` LTS・EoL 済みの Node.js 20 は対象外）
 - **npm** `10+`
 
 Rust / Go / Python 等の追加ツールチェーンは不要です。
@@ -176,9 +176,9 @@ MCP クライアント設定に付属の stdio ブリッジ（`dist/electron/mcp
 npm run pack:dir
 
 # 現在の OS 向け配布パッケージを生成
-npm run dist:win    # Windows: *-win-x64-setup.exe ＆ *-win-x64-portable.exe
-npm run dist:mac    # macOS:   *-mac-arm64.dmg ＆ *-mac-arm64.zip
-npm run dist:linux  # Linux:   *-linux-x64.AppImage ＆ *-linux-x64.deb
+npm run dist:win    # Windows (x64 / arm64): *-setup.exe ＆ *-portable.exe
+npm run dist:mac    # macOS (arm64):         *-mac-arm64.dmg ＆ *-mac-arm64.zip
+npm run dist:linux  # Linux (x64 / aarch64): *.AppImage ＆ *.deb ＆ *.rpm
 ```
 
 ### GitHub Actions による自動リリース（デプロイ）フロー

@@ -201,6 +201,6 @@
     3. **`publish`**: 全 OS の配布物を集約し、`SHA256SUMS.txt` を自動生成して **GitHub Draft Release** として作成（メンテナーが確認後に Publish）。
   - コード署名は段階導入とし、フェーズ 1 は未署名ビルド（`CSC_IDENTITY_AUTO_DISCOVERY=false`）＋ `SHA256SUMS.txt` 検証＋初回起動手順案内、将来は GitHub Secrets に証明書を設定して署名・公証へ移行可能な設計とする。
 - **配布ターゲット (`electron-builder.yml`)**:
-  - **Windows (`x64`)**: `*-win-x64-setup.exe`（NSIS インストーラ） / `*-win-x64-portable.exe`（Portable 実行ファイル）
+  - **Windows (`x64` / `arm64`)**: `*-win-*-setup.exe`（NSIS インストーラ） / `*-win-*-portable.exe`（Portable 実行ファイル）
   - **macOS (`arm64`)**: `*-mac-arm64.dmg` / `*-mac-arm64.zip`
-  - **Linux (`x64`)**: `*-linux-x64.AppImage` / `*-linux-x64.deb`
+  - **Linux (`x64` / `aarch64`)**: `*.AppImage` / `*.deb`（Debian・Ubuntu 系） / `*.rpm`（Fedora・RHEL・Rocky・AlmaLinux 系）
