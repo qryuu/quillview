@@ -1,0 +1,2 @@
+# Preserve exact Shift_JIS (CP932) bytes and CRLF line endings across all OSes
+samples/sales_sjis.csv -text
