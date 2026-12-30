@@ -13,6 +13,8 @@
 
 When AI agents write most of your code and manage Git for you, opening a heavyweight IDE just to inspect Markdown, check CSV tables, or make quick tweaks feels excessive. **QuillView** is a fast, distraction-free 3-pane desktop workbench that watches files in real time, renders rich documents cleanly, and connects bidirectionally with AI agents via an embedded **Model Context Protocol (MCP)** server.
 
+![QuillView — 3-Pane Markdown Viewer & Inline Review](./docs/screenshots/hero-en.png)
+
 ---
 
 ## Download
@@ -37,15 +39,21 @@ Pre-built binaries are available on the [GitHub Releases](https://github.com/qry
 - **GFM, Math & Diagrams built in**: Renders GitHub Flavored Markdown tables, task lists, strikethrough, local **KaTeX** math (`$...$` / `$$...$$`, zero CDN), **Mermaid** diagrams (`securityLevel: 'strict'`), and workspace-relative images safely via `quillview-asset://`.
 - **Paragraph-level review**: Click any paragraph to select it and attach targeted instructions for your AI agent.
 
+![Markdown Split Editor & Light Theme](./docs/screenshots/markdown-split-light.png)
+
 ### 2. High-Speed 10,000-Row CSV Grid & Safe Encoding Handling
 - **Built for real-world data**: Smooth virtual scrolling for `10,000+` rows with numeric-aware sorting, global & per-column filters, and `Prev`/`Next` cell search that auto-scrolls directly to matches.
 - **Direct cell editing without Excel surprises**: Edit any cell in place without unwanted date auto-formatting or leading-zero stripping—even while sorted or filtered.
 - **UTF-8 / UTF-8 BOM / Shift_JIS (CP932) support**: Auto-detects Japanese Shift_JIS files, lets you re-read with another encoding, and warns you explicitly before any lossy conversion (showing exact unmappable characters).
 
+![10,000-Row Virtual CSV Grid & Embedded MCP Inspector](./docs/screenshots/csv-and-mcp.png)
+
 ### 3. Lightweight Code Viewer, Line Editor & Real-Time Auto-Reload
 - **Clean syntax highlighting**: Supports TypeScript, JavaScript, Python, JSON, HTML, CSS, Markdown, Shell, and YAML with line-range selection (`Shift+Click`) and double-click inline line editing.
 - **Instant sync with AI edits**: Built-in `fs.watch` automatically reloads files the moment an AI agent edits them on disk and highlights every changed line in the gutter and **Unified / Split Diff** overlay.
 - **Non-destructive conflict protection**: If you have unsaved edits when a file changes externally, QuillView never overwrites your work—instead it shows a banner to **View Diff**, **Reload**, or **Keep Buffer**.
+
+![Real-Time Auto-Reload & Diff Overlay](./docs/screenshots/code-diff.png)
 
 ### 4. Three Ways to Collaborate with AI
 
